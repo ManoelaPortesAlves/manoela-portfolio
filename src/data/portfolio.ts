@@ -84,87 +84,76 @@ export const portfolio: PortfolioData = {
     },
   ],
   projects: [
-  {
-    "name": "Sourcewise AI",
-    "type": "IA aplicada e front-end",
-    "description": "Assistente de documentação com recuperação BM25, fontes inspecionáveis e interface acessível. Demo pública extrativa; integração opcional com OpenAI na aplicação completa.",
-    "responsibilities": [
-      "Acessibilidade",
-      "Contratos de API",
-      "Avaliação",
-      "Testes de navegador"
-    ],
-    "stack": [
-      "Next.js",
-      "TypeScript",
-      "Python",
-      "FastAPI",
-      "SQLite"
-    ],
-    "repositoryUrl": "https://github.com/ManoelaPortesAlves/sourcewise-ai",
-    "demoUrl": "https://manoelaportesalves.github.io/sourcewise-ai/",
-    "caseStudyUrl": "https://github.com/ManoelaPortesAlves/sourcewise-ai/blob/main/docs/case-study.md",
-    "status": "Documentos fictícios · sem chamadas pagas"
-  },
-  {
-    "name": "Bclouder — explorador de países",
-    "type": "Front-end Angular",
-    "description": "Busca por país, capital e código, filtros regionais, ordenação e detalhes acessíveis. Snapshot com 250 países, origem e licença documentadas.",
-    "responsibilities": [
-      "Signals",
-      "Estado derivado",
-      "Validação dos dados",
-      "Teclado e foco"
-    ],
-    "stack": [
-      "Angular",
-      "TypeScript",
-      "CSS",
-      "Testes"
-    ],
-    "repositoryUrl": "https://github.com/ManoelaPortesAlves/Bclouder-technical",
-    "caseStudyUrl": "https://github.com/ManoelaPortesAlves/Bclouder-technical/blob/main/docs/case-study.md",
-    "status": "Código e estudo de caso"
-  },
-  {
-    "name": "SaaS Finance Dashboard",
-    "type": "Protótipo de interface",
-    "description": "Dashboard financeiro com dados fictícios, edição de contratos por teclado, restauração de foco e persistência local validada. Sem autenticação ou backend financeiro.",
-    "responsibilities": [
-      "Estados da interface",
-      "Formulários",
-      "Diálogos acessíveis",
-      "Persistência local"
-    ],
-    "stack": [
-      "React",
-      "Next.js",
-      "TypeScript",
-      "CSS"
-    ],
-    "repositoryUrl": "https://github.com/ManoelaPortesAlves/saas-finance-dashboard",
-    "status": "Dados fictícios"
-  },
-  {
-    "name": "Manoela Portfolio",
-    "type": "Apresentação técnica",
-    "description": "Portfólio com componentes reutilizáveis, conteúdo tipado separado da interface e publicação estática automatizada. Reúne projetos, demonstrações e decisões de engenharia.",
-    "responsibilities": [
-      "Componentização",
-      "Tipagem do conteúdo",
-      "CI",
-      "Publicação estática"
-    ],
-    "stack": [
-      "Next.js",
-      "React",
-      "TypeScript",
-      "Tailwind CSS"
-    ],
-    "repositoryUrl": "https://github.com/ManoelaPortesAlves/manoela-portfolio",
-    "status": "Código disponível"
-  }
-],
+    {
+      name: "Sourcewise AI",
+      type: "IA aplicada e front-end",
+      description:
+        "Assistente de documentação com recuperação BM25, fontes inspecionáveis e interface acessível. Demo pública extrativa; integração opcional com OpenAI na aplicação completa.",
+      responsibilities: [
+        "Acessibilidade",
+        "Contratos de API",
+        "Avaliação",
+        "Testes de navegador",
+      ],
+      stack: ["Next.js", "TypeScript", "Python", "FastAPI", "SQLite"],
+      repositoryUrl: "https://github.com/ManoelaPortesAlves/sourcewise-ai",
+      demoUrl: "https://manoelaportesalves.github.io/sourcewise-ai/",
+      caseStudyUrl:
+        "https://github.com/ManoelaPortesAlves/sourcewise-ai/blob/main/docs/case-study.md",
+      status: "Documentos fictícios · sem chamadas pagas",
+    },
+    {
+      name: "Bclouder — explorador de países",
+      type: "Front-end Angular",
+      description:
+        "Busca por país, capital e código, filtros regionais, ordenação e detalhes acessíveis. Snapshot com 250 países, origem e licença documentadas.",
+      responsibilities: [
+        "Signals",
+        "Estado derivado",
+        "Validação dos dados",
+        "Teclado e foco",
+      ],
+      stack: ["Angular", "TypeScript", "CSS", "Testes"],
+      repositoryUrl: "https://github.com/ManoelaPortesAlves/Bclouder-technical",
+      caseStudyUrl:
+        "https://github.com/ManoelaPortesAlves/Bclouder-technical/blob/main/docs/case-study.md",
+      status: "Código e estudo de caso",
+    },
+    {
+      name: "SaaS Finance Dashboard",
+      type: "Front-end e API autenticada",
+      description:
+        "Dashboard com dados fictícios, sessões verificadas no servidor, autorização por espaço, papéis leitor/editor e contratos persistidos em SQLite. Paginação e conflitos de edição são validados na API.",
+      responsibilities: [
+        "Estados da interface",
+        "Formulários",
+        "Diálogos acessíveis",
+        "Autorização por espaço",
+        "Concorrência e persistência",
+      ],
+      stack: ["React", "Next.js", "TypeScript", "CSS", "Better Auth", "SQLite"],
+      repositoryUrl:
+        "https://github.com/ManoelaPortesAlves/saas-finance-dashboard",
+      caseStudyUrl:
+        "https://github.com/ManoelaPortesAlves/saas-finance-dashboard/blob/feat/ui-dashboard-premium/docs/case-study.md",
+      status: "Dados fictícios",
+    },
+    {
+      name: "Manoela Portfolio",
+      type: "Apresentação técnica",
+      description:
+        "Portfólio com componentes reutilizáveis, conteúdo tipado separado da interface e publicação estática automatizada. Reúne projetos, demonstrações e decisões de engenharia.",
+      responsibilities: [
+        "Componentização",
+        "Tipagem do conteúdo",
+        "CI",
+        "Publicação estática",
+      ],
+      stack: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
+      repositoryUrl: "https://github.com/ManoelaPortesAlves/manoela-portfolio",
+      status: "Código disponível",
+    },
+  ],
   ai: {
     title: "IA aplicada ao desenvolvimento",
     description:

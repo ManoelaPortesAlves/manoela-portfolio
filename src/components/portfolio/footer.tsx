@@ -6,10 +6,12 @@ export function Footer() {
       <div className="mx-auto flex max-w-7xl flex-col gap-5 text-sm sm:flex-row sm:items-end sm:justify-between">
         <div>
           <p className="font-semibold text-white">Manoela Portes Alves</p>
-          <p className="mt-1 text-slate-400">Senior Front-end Developer &amp; Tech Lead</p>
+          <p className="mt-1 text-slate-400">
+            Senior Front-end Developer &amp; Tech Lead
+          </p>
         </div>
         <div className="text-slate-400 sm:text-right">
-          <p>Designed &amp; built with Next.js, TypeScript and Vercel.</p>
+          <p>Desenvolvido com Next.js e TypeScript.</p>
           <p className="mt-1">© {currentYear}</p>
         </div>
       </div>
