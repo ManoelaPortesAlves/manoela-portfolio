@@ -17,6 +17,7 @@ export type Project = {
   slug?: string;
   demoUrl?: string;
   repositoryUrl?: string;
+  caseStudyUrl?: string;
 };
 
 export type FocusArea = {

@@ -52,16 +52,19 @@ export function ProjectCard({ project }: ProjectCardProps) {
           ))}
         </ul>
       </div>
+      <div className="mt-auto flex flex-wrap gap-x-5 gap-y-3 pt-7">
       {caseUrl ? (
         <a
           href={caseUrl}
           {...(isExternal ? { target: "_blank", rel: "noopener noreferrer" } : {})}
-          className="mt-auto inline-flex w-fit items-center gap-2 pt-7 text-sm font-semibold text-cyan-300 transition-colors hover:text-cyan-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cyan-200"
-          aria-label={`Ver case: ${project.name}${isExternal ? " (abre em uma nova aba)" : ""}`}
+          className="inline-flex w-fit items-center gap-2 text-sm font-semibold text-cyan-300 transition-colors hover:text-cyan-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cyan-200"
+          aria-label={`${project.demoUrl ? "Experimentar" : "Ver código"}: ${project.name}${isExternal ? " (abre em uma nova aba)" : ""}`}
         >
-          Ver case <span aria-hidden="true">{isExternal ? "↗" : "→"}</span>
+          {project.demoUrl ? "Experimentar" : "Ver código"}
         </a>
       ) : null}
+      {project.caseStudyUrl ? <a href={project.caseStudyUrl} target="_blank" rel="noopener noreferrer" className="text-sm font-semibold text-cyan-300 underline underline-offset-4" aria-label={`Estudo de caso: ${project.name} (abre em uma nova aba)`}>Estudo de caso</a> : null}
+      </div>
     </article>
   );
 }
