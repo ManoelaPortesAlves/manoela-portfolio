@@ -18,7 +18,11 @@ export const metadata: Metadata = {
     "Portfólio de Manoela Portes Alves, Senior Front-end Developer especializada em React, Next.js, TypeScript, arquitetura front-end e IA aplicada ao desenvolvimento.",
 };
 
-export default function RootLayout({ children }: LayoutProps<"/">) {
+export default function RootLayout({
+  children,
+}: {
+  children: React.ReactNode;
+}) {
   return (
     <html
       lang="pt-BR"

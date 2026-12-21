@@ -85,6 +85,22 @@ export const portfolio: PortfolioData = {
   ],
   projects: [
     {
+      name: "Sourcewise AI",
+      type: "Projeto pessoal",
+      description:
+        "Assistente de documentação com interface acessível, recuperação BM25, respostas com fontes e integração opcional com OpenAI.",
+      responsibilities: [
+        "Interface responsiva",
+        "Acessibilidade",
+        "Validação de citações",
+        "Avaliação reproduzível",
+        "CI",
+      ],
+      stack: ["Next.js", "TypeScript", "Python", "FastAPI", "SQLite", "OpenAI"],
+      repositoryUrl: "https://github.com/ManoelaPortesAlves/sourcewise-ai",
+      status: "Código e avaliações disponíveis",
+    },
+    {
       name: "Backoffice corporativo de contratos",
       type: "Case profissional",
       description:
@@ -125,14 +141,22 @@ export const portfolio: PortfolioData = {
         "Banco de dados",
         "Experiência do usuário",
       ],
-      stack: ["React", "TypeScript", "Cloudflare Workers", "D1", "R2", "Markdown"],
+      stack: [
+        "React",
+        "TypeScript",
+        "Cloudflare Workers",
+        "D1",
+        "R2",
+        "Markdown",
+      ],
     },
     {
       name: "Currículo Match",
       type: "Projeto pessoal",
       description:
         "Aplicação que utiliza inteligência artificial para analisar currículos e identificar o nível de aderência de candidatos a uma determinada vaga.",
-      stack: ["React", "TypeScript", "Electron", "IA"],
+      stack: ["React", "TypeScript", "Electron", "Matching local"],
+      repositoryUrl: "https://github.com/ManoelaPortesAlves/curriculo-match",
       status: "Em evolução",
     },
   ],
@@ -147,7 +171,8 @@ export const portfolio: PortfolioData = {
       },
       {
         title: "MCP",
-        description: "Integração entre ferramentas, contexto e desenvolvimento.",
+        description:
+          "Integração entre ferramentas, contexto e desenvolvimento.",
       },
       {
         title: "Figma + IA",
@@ -159,7 +184,8 @@ export const portfolio: PortfolioData = {
       },
       {
         title: "Automação",
-        description: "Redução de tarefas repetitivas no ciclo de desenvolvimento.",
+        description:
+          "Redução de tarefas repetitivas no ciclo de desenvolvimento.",
       },
     ],
   },
@@ -182,11 +208,26 @@ export const portfolio: PortfolioData = {
     },
     {
       title: "Qualidade",
-      items: ["ESLint", "Cypress", "Jest", "Vitest", "Acessibilidade", "Performance"],
+      items: [
+        "ESLint",
+        "Cypress",
+        "Jest",
+        "Vitest",
+        "Acessibilidade",
+        "Performance",
+      ],
     },
     {
       title: "DevOps / Cloud",
-      items: ["Git", "GitLab CI/CD", "Docker", "Terraform", "Google Cloud", "Cloud Run", "Cloudflare"],
+      items: [
+        "Git",
+        "GitLab CI/CD",
+        "Docker",
+        "Terraform",
+        "Google Cloud",
+        "Cloud Run",
+        "Cloudflare",
+      ],
     },
     {
       title: "IA",
